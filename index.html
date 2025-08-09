@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        transition: background-color 0.3s;
+        padding: 20px;
+        font-family: Arial, sans-serif;
+      }
+
+      #validation-input {
+        border: 3px solid #bdbdbd;
+        padding: 6px;
+        margin-top: 10px;
+        font-size: 16px;
+      }
+
+      #validation-input.valid {
+        border-color: #4caf50;
+      }
+
+      #validation-input.invalid {
+        border-color: #f44336;
+      }
+
+      section {
+        margin-bottom: 40px;
+      }
+
+      h2 {
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <h2>1. Зміна кольору фону</h2>
+      <form id="color-form">
+        <label>
+          <input type="radio" name="color" value="red" checked />
+          Red
+        </label>
+        <label>
+          <input type="radio" name="color" value="white" />
+          White
+        </label>
+        <label>
+          <input type="radio" name="color" value="green" />
+          Green
+        </label>
+      </form>
+    </section>
+
+    <section>
+      <h2>2. Введення імені</h2>
+      <input type="text" placeholder="Ваше ім'я?" id="name-input" />
+      <h1>Привіт, <span id="name-output">незнайомець</span>!</h1>
+    </section>
+
+    <section>
+      <h2>3. Перевірка довжини інпуту</h2>
+      <input
+        type="text"
+        id="validation-input"
+        data-length="6"
+        placeholder="Введи 6 символів"
+      />
+    </section>
+
+    <section>
+      <h2>4. Зміна розміру тексту</h2>
+      <input
+        id="font-size-control"
+        type="range"
+        min="10"
+        max="100"
+        value="16"
+      />
+      <br />
+      <span id="text">Абракадабра!</span>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
